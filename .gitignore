@@ -1,32 +1,37 @@
-# Python cache
-__pycache__/
-*.py[cod]
-*.pyo
 
-# Virtual environment
-venv/
-.venv/
-env/
-
-# Environment variables
+# Environment and secrets
 .env
 .env.*
-
-# Google Cloud credentials
+!.env.example
 *service-account*.json
 *credentials*.json
-application_default_credentials.json
+*.pem
+*.key
 
-# Local configuration
-config.local.py
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Airflow logs and database
+logs/
+*.log
+airflow.db/
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
 
 # IDE
-.vscode/
 .idea/
+.vscode/
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log

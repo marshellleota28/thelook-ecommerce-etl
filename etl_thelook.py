@@ -1,4 +1,3 @@
-
 # ==========================================
 # THELOOK ECOMMERCE - DATA ENGINEERING ETL
 # Step 1: Extract dan validasi data CSV
